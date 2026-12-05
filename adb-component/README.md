@@ -78,3 +78,16 @@ The published `adb-component-35.0.2-r1` artifacts live in the public
 archive preserves the exact original build recipe and inputs. Later additions
 to CI such as the pinned rootfs Docker builder extend reproducibility without
 replacing those assets; a changed runtime requires a new component revision.
+
+## Immutable publication and interrupted-upload recovery
+
+The publication helper checks every required runtime, checksum, source and
+relink asset against GitHub's SHA-256 and byte length. New releases stay draft
+until all required assets are uploaded and verified. Rerunning an interrupted
+release only uploads missing files when all existing bytes match the same local
+build; different bytes fail, and `--clobber` is never used. A complete published
+version is verified using its original checksum and preserved. If a CI rebuild
+has different UPX bytes, the helper explicitly reports that mismatch instead of
+claiming reproduction or replacing the original. Use a new revision to publish
+different bytes. `identity.py` resolves the revision once for all archive and CI
+artifact names; publication and version-bump tests run before compilation.
