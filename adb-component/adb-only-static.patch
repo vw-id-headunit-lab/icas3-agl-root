@@ -1,0 +1,107 @@
+--- a/vendor/CMakeLists.txt
++++ b/vendor/CMakeLists.txt
+@@ -88,7 +88,7 @@
+ pkg_check_modules(libbrotlidec REQUIRED IMPORTED_TARGET libbrotlidec)
+ pkg_check_modules(libbrotlienc REQUIRED IMPORTED_TARGET libbrotlienc)
+ pkg_check_modules(liblz4 REQUIRED IMPORTED_TARGET liblz4)
+-pkg_check_modules(libpcre2-8 REQUIRED IMPORTED_TARGET libpcre2-8)
++
+ if(ANDROID_TOOLS_USE_BUNDLED_LIBUSB)
+ 	include(CMakeLists.libusb.txt)
+ 	if(ANDROID_TOOLS_LIBUSB_ENABLE_UDEV)
+@@ -112,44 +112,13 @@
+ 
+ include(CMakeLists.libbase.txt)
+ include(CMakeLists.adb.txt)
+-include(CMakeLists.sparse.txt)
+-include(CMakeLists.fastboot.txt)
+-include(CMakeLists.f2fstools.txt)
+-include(CMakeLists.mke2fs.txt)
+-include(CMakeLists.partition.txt)
+-include(CMakeLists.mkbootimg.txt)
+-include(CMakeLists.libufdt.txt)
+-include(CMakeLists.avb.txt)
+ 
+-# Targets which should be installed by `make install`.
+-install(TARGETS
+-	"${ANDROID_MKE2FS_NAME}"
+-	adb
+-	append2simg
+-	fastboot
+-	img2simg
+-	lpadd
+-	lpdump
+-	lpflash
+-	lpmake
+-	lpunpack
+-	make_f2fs
+-	sload_f2fs
+-	simg2img
+-	ext2simg
+-	DESTINATION bin)
+ 
+-if(NOT APPLE)
+-	install(TARGETS
+-		e2fsdroid
+-		DESTINATION bin)
+-endif()
+ 
+-# Install common completion files.
+-install(FILES adb/adb.bash RENAME adb DESTINATION "${COMPLETION_COMMON_DIR}")
+-install(FILES core/fastboot/fastboot.bash RENAME fastboot DESTINATION "${COMPLETION_COMMON_DIR}")
+ 
+-# Install license files.
+-# Disabled for now, see https://github.com/nmeum/android-tools/issues/30#issuecomment-855365636
+-#set(LICENSE_DIR "${CMAKE_INSTALL_FULL_DATADIR}/licenses/android-tools")
+-#install(FILES core/NOTICE RENAME AOSP_LICENSE DESTINATION "${LICENSE_DIR}")
++
++
++
++
++
++install(TARGETS adb DESTINATION bin)
+--- a/vendor/CMakeLists.adb.txt
++++ b/vendor/CMakeLists.adb.txt
+@@ -185,6 +185,11 @@
+ 	  adb/types.cpp
+ 	  ${ADB_KEY_TYPE_PROTO_HDRS})
+ 
++add_library(libzip STATIC libziparchive/zip_archive.cc libziparchive/zip_archive_stream_entry.cc libziparchive/zip_cd_entry_map.cc libziparchive/zip_error.cpp libziparchive/zip_writer.cc)
++target_include_directories(libzip PUBLIC libziparchive/incfs_support/include libziparchive/include libbase/include logging/liblog/include)
++target_compile_definitions(libzip PRIVATE -DZLIB_CONST -D_FILE_OFFSET_BITS=64 -D_GNU_SOURCE)
++target_link_libraries(libzip PUBLIC libbase z)
++
+ target_include_directories(adb PRIVATE
+ 	core/include libbase/include adb
+ 	core/libcrypto_utils/include boringssl/include)
+@@ -202,9 +207,9 @@
+ 	crypto
+ 	ssl
+ 	protobuf::libprotobuf
+-	PkgConfig::libbrotlicommon
+ 	PkgConfig::libbrotlidec
+ 	PkgConfig::libbrotlienc
++	PkgConfig::libbrotlicommon
+ 	PkgConfig::liblz4
+ 	Threads::Threads
+ 	z
+--- a/vendor/adb/client/main.cpp
++++ b/vendor/adb/client/main.cpp
+@@ -130,7 +130,7 @@
+ 
+     init_reconnect_handler();
+ 
+-    if (!getenv("ADB_USB") || strcmp(getenv("ADB_USB"), "0") != 0) {
++    if (false) { // BetterMEB component: explicit TCP endpoints only.
+         if (is_libusb_enabled()) {
+             libusb::usb_init();
+         } else {
+@@ -140,7 +140,7 @@
+         adb_notify_device_scan_complete();
+     }
+ 
+-    if (!getenv("ADB_EMU") || strcmp(getenv("ADB_EMU"), "0") != 0) {
++    if (false) { // BetterMEB component: no emulator port scanning.
+         local_init(android::base::StringPrintf("tcp:%d", DEFAULT_ADB_LOCAL_TRANSPORT_PORT));
+     }
+ 

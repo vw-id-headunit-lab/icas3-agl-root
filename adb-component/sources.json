@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "version": "35.0.2-r1",
+  "sources": [
+    {
+      "name": "android-tools-35.0.2.tar.xz",
+      "url": "https://github.com/nmeum/android-tools/releases/download/35.0.2/android-tools-35.0.2.tar.xz",
+      "sha256": "d2c3222280315f36d8bfa5c02d7632b47e365bfe2e77e99a3564fb6576f04097"
+    },
+    {
+      "name": "protobuf-21.12.tar.gz",
+      "url": "https://api.github.com/repos/protocolbuffers/protobuf/tarball/v21.12",
+      "sha256": "64e34389dce3af8e08c7c1e1c0bdee2db015905cf25f219fc46ac0b041251a64"
+    }
+  ],
+  "upx_version": "5.2.1",
+  "target": "linux/arm64",
+  "libc": "musl",
+  "build_platform": "Alpine Linux v3.22 aarch64"
+}
