@@ -1,0 +1,3 @@
+# Preserve exact upstream notice bytes and unified-diff context whitespace.
+*.patch -whitespace
+licenses/* -whitespace

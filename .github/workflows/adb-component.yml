@@ -1,0 +1,124 @@
+name: Build standalone ADB component
+
+on:
+  pull_request:
+    paths: ['adb-component/**', '.github/workflows/adb-component.yml']
+  push:
+    branches: [main]
+    paths: ['adb-component/**', '.github/workflows/adb-component.yml']
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the pinned component revision if it does not exist
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 30
+    outputs:
+      version: ${{ steps.identity.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Resolve component version and test publication
+        id: identity
+        run: |
+          python3 adb-component/identity.py
+          python3 -B -m unittest discover -s adb-component/tests -v
+      - name: Fetch pinned ARM64 build inputs
+        run: python3 adb-component/prepare.py --output build/adb-inputs
+      - name: Build static AOSP ADB in isolated Alpine
+        run: |
+          mkdir -p build/adb-output
+          docker build --platform linux/arm64 --network=none \
+            --file adb-component/Dockerfile --tag bettermeb-adb-builder:3.22.8 build/adb-inputs/inputs
+          docker run --rm --network=none --platform linux/arm64 \
+            -v "$PWD/build/adb-inputs/inputs:/inputs:ro" \
+            -v "$PWD/build/adb-inputs/packages:/packages:ro" \
+            -v "$PWD/adb-component:/recipe:ro" \
+            -v "$PWD/build/adb-output:/output" \
+            bettermeb-adb-builder:3.22.8 /bin/sh /recipe/build-linux.sh
+      - name: Install fixed UPX and create runtime archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v5.2.1 --repo upx/upx --pattern upx-5.2.1-arm64_linux.tar.xz --dir build
+          echo 'a72d112c5970a904a31da0b9c84f919bc16b9a311787c12245508544a78c7d36  build/upx-5.2.1-arm64_linux.tar.xz' | sha256sum -c -
+          tar -xJf build/upx-5.2.1-arm64_linux.tar.xz -C build
+          python3 adb-component/package.py --binary build/adb-output/adb-static \
+            --output build/adb-release --upx build/upx-5.2.1-arm64_linux/upx
+      - name: Run packed ADB without a system runtime
+        run: |
+          mkdir build/empty-adb-root
+          tar -xzf build/adb-release/bettermeb-adb-${{ steps.identity.outputs.version }}-linux-arm64.tar.gz -C build/empty-adb-root
+          test ! -e build/empty-adb-root/lib
+          sudo chroot build/empty-adb-root /bin/adb version
+          mkdir -p build/empty-adb-root/{proc,dev,run,tmp,home}
+          sudo mount --bind /proc build/empty-adb-root/proc
+          sudo mount --bind /dev build/empty-adb-root/dev
+          cleanup() {
+            sudo env HOME=/home TMPDIR=/tmp ADB_SERVER_SOCKET=localfilesystem:/run/component.sock \
+              chroot build/empty-adb-root /bin/adb kill-server || true
+            sudo umount build/empty-adb-root/dev || true
+            sudo umount build/empty-adb-root/proc || true
+          }
+          trap cleanup EXIT
+          sudo env HOME=/home TMPDIR=/tmp ADB_SERVER_SOCKET=localfilesystem:/run/component.sock \
+            chroot build/empty-adb-root /bin/adb -L localfilesystem:/run/component.sock server nodaemon > build/component-server.log 2>&1 &
+          server_pid=$!
+          sleep 1
+          sudo env HOME=/home TMPDIR=/tmp ADB_SERVER_SOCKET=localfilesystem:/run/component.sock \
+            chroot build/empty-adb-root /bin/adb devices
+          sudo env HOME=/home TMPDIR=/tmp ADB_SERVER_SOCKET=localfilesystem:/run/component.sock \
+            chroot build/empty-adb-root /bin/adb kill-server
+          wait "$server_pid"
+          sudo env HOME=/home TMPDIR=/tmp ADB_SERVER_SOCKET=localfilesystem:/run/component.sock \
+            chroot build/empty-adb-root /bin/adb start-server
+          sudo env HOME=/home TMPDIR=/tmp ADB_SERVER_SOCKET=localfilesystem:/run/component.sock \
+            chroot build/empty-adb-root /bin/adb devices
+          sh -n adb-component/build-linux.sh
+          python3 -m py_compile adb-component/prepare.py adb-component/package.py
+      - name: Package exact sources, recipe and relinking materials
+        run: |
+          tar -czf build/adb-release/bettermeb-adb-${{ steps.identity.outputs.version }}-source.tar.gz \
+            adb-component build/adb-inputs/inputs/android-tools-35.0.2.tar.xz \
+            build/adb-inputs/inputs/protobuf-21.12.tar.gz \
+            build/adb-inputs/inputs/alpine-minirootfs-3.22.8-aarch64.tar.gz build/adb-output/adb-static
+          cp build/adb-output/adb-relink.tar.gz build/adb-release/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: standalone-adb-${{ steps.identity.outputs.version }}
+          path: build/adb-release/
+          if-no-files-found: error
+  publish:
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publish)
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: standalone-adb-${{ needs.build.outputs.version }}
+          path: component
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reconcile an immutable component prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          COMPONENT_VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          python3 adb-component/release.py --repo "$GH_REPO" \
+            --version "$COMPONENT_VERSION" --directory component --commit "$GITHUB_SHA"

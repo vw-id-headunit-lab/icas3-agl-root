@@ -1,0 +1,555 @@
+[
+  {
+    "name": "acl-libs",
+    "version": "2.3.2-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/acl-libs-2.3.2-r1.apk",
+    "size_bytes": 15322,
+    "sha256": "373be0917b78687e94e813ad1a5afdddb798fed414e23566eb237effdcecaeea"
+  },
+  {
+    "name": "binutils",
+    "version": "2.44-r3",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/binutils-2.44-r3.apk",
+    "size_bytes": 3336460,
+    "sha256": "4e08a500a402ffef9bc9bd4adf4fea5ff72446767b59f0177df6de46708a3b52"
+  },
+  {
+    "name": "brotli",
+    "version": "1.1.1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/brotli-1.1.1-r0.apk",
+    "size_bytes": 11325,
+    "sha256": "3cdae79e10d6ef04e7e5e4dd0399b17cd999d29616006b4b77e0cb09c22ef341"
+  },
+  {
+    "name": "brotli-dev",
+    "version": "1.1.1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/brotli-dev-1.1.1-r0.apk",
+    "size_bytes": 14393,
+    "sha256": "953fe0d1dd232fac74af462ab048421f1f977164c930c125620e12644cbc88f8"
+  },
+  {
+    "name": "brotli-libs",
+    "version": "1.1.1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/brotli-libs-1.1.1-r0.apk",
+    "size_bytes": 404438,
+    "sha256": "c4ecb26f02ab93c7e41c019c98bf024bd6d90593be308a003bc516806732500e"
+  },
+  {
+    "name": "brotli-static",
+    "version": "1.1.1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/brotli-static-1.1.1-r0.apk",
+    "size_bytes": 2590129,
+    "sha256": "9250a750b6c9f620de08e0055a5290ae62e1db7df128972f21555ec77a1f7e4e"
+  },
+  {
+    "name": "bsd-compat-headers",
+    "version": "0.7.2-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/bsd-compat-headers-0.7.2-r6.apk",
+    "size_bytes": 12017,
+    "sha256": "daaecac42e2f9c09ee9446da206c4da5435bb920f828709afa57f9e62a805308"
+  },
+  {
+    "name": "build-base",
+    "version": "0.5-r3",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/build-base-0.5-r3.apk",
+    "size_bytes": 1295,
+    "sha256": "a6ab1cd1eb64a16ac5445b3575f6539b822dc147c50b6b0a7aa6e84d13f7805c"
+  },
+  {
+    "name": "c-ares",
+    "version": "1.34.9-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/c-ares-1.34.9-r0.apk",
+    "size_bytes": 111586,
+    "sha256": "9ff2336ef422f2278e0f854ab914c5115747e5621205f85b4d1290c755923e05"
+  },
+  {
+    "name": "ca-certificates",
+    "version": "20261020-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/ca-certificates-20261020-r0.apk",
+    "size_bytes": 130941,
+    "sha256": "dccb394d104e7dcefa64101131119fbf0a674d75e0c6913daea7dace9eb2ea27"
+  },
+  {
+    "name": "ca-certificates-bundle",
+    "version": "20261020-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/ca-certificates-bundle-20261020-r0.apk",
+    "size_bytes": 107099,
+    "sha256": "eb15a8dba0e6ae8c540d172836d44fe058d6c64adc4a2fca5d2c6eaffa015f1c"
+  },
+  {
+    "name": "cmake",
+    "version": "3.31.7-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/cmake-3.31.7-r1.apk",
+    "size_bytes": 19186012,
+    "sha256": "f8d69cef1e81639b798118004c40a4df82b752c23792e137a431c1eb122c4dfa"
+  },
+  {
+    "name": "curl",
+    "version": "8.14.1-r4",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/curl-8.14.1-r4.apk",
+    "size_bytes": 165260,
+    "sha256": "3a9d21f071031f36a323dc245005b6f711e7e0a9f76854dd5c85be0ba8a7e651"
+  },
+  {
+    "name": "file",
+    "version": "5.46-r2",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/file-5.46-r2.apk",
+    "size_bytes": 10244,
+    "sha256": "bb2b709b6290f25690c37bbf2a702ad1909bbf6fdc7e99976b4b6682ad1e0d98"
+  },
+  {
+    "name": "fortify-headers",
+    "version": "1.1-r5",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/fortify-headers-1.1-r5.apk",
+    "size_bytes": 6786,
+    "sha256": "5a1b83f74383c39b896762b1ecf630dd879d6720ebc736056374b69cb263a8c6"
+  },
+  {
+    "name": "g++",
+    "version": "14.2.0-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/g++-14.2.0-r6.apk",
+    "size_bytes": 15730102,
+    "sha256": "a9eaddb74680dfb76b964d22249950275cbd30f6cf870dccc0a882459b388fa8"
+  },
+  {
+    "name": "gcc",
+    "version": "14.2.0-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/gcc-14.2.0-r6.apk",
+    "size_bytes": 50041118,
+    "sha256": "0224b985a055ef90324dee9a65c5683f28499f0798db23cae90b40ebba620772"
+  },
+  {
+    "name": "gmock",
+    "version": "1.16.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/gmock-1.16.0-r0.apk",
+    "size_bytes": 37920,
+    "sha256": "b0033f20c4a646220fa6e0c981f5636fa041bb97b1305f5192e301b42333e17a"
+  },
+  {
+    "name": "gmp",
+    "version": "6.3.0-r3",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/gmp-6.3.0-r3.apk",
+    "size_bytes": 223215,
+    "sha256": "0d2eb1079b1b5692e9e6652ff0e269caeb9c812f483e34c88d461c03bcf75460"
+  },
+  {
+    "name": "gtest",
+    "version": "1.16.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/gtest-1.16.0-r0.apk",
+    "size_bytes": 147689,
+    "sha256": "6697c19e0ac79a3c4b85872177a6c4a0a22fe03e0097f6c12edd3a721e18b985"
+  },
+  {
+    "name": "gtest-dev",
+    "version": "1.16.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/gtest-dev-1.16.0-r0.apk",
+    "size_bytes": 239937,
+    "sha256": "19b7bc0c31b0533a854b8da497c746ae1a6d0bf10d97ddd7a7c6c75cf962c58f"
+  },
+  {
+    "name": "isl26",
+    "version": "0.26-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/isl26-0.26-r1.apk",
+    "size_bytes": 859563,
+    "sha256": "1283f7ec497ea57044a8ca0a55baf687ed8e36467ba91d9c2f3ee8df7de38c23"
+  },
+  {
+    "name": "jansson",
+    "version": "2.14.1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/jansson-2.14.1-r0.apk",
+    "size_bytes": 49781,
+    "sha256": "f57c3bceb823add72ee0ccbf17aa7fc98596ff9eb0c11d0e5a2c28260ea87dcd"
+  },
+  {
+    "name": "libarchive",
+    "version": "3.8.11-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libarchive-3.8.11-r0.apk",
+    "size_bytes": 330106,
+    "sha256": "b8dae0329e607ea7d1aa4e0f271edb2ef8aeb3912a1b66dad2c3dbfcd6b6997b"
+  },
+  {
+    "name": "libatomic",
+    "version": "14.2.0-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libatomic-14.2.0-r6.apk",
+    "size_bytes": 10334,
+    "sha256": "7b4427d24bf2e3418a1a3ea97eef81aedbe7aa060ad186ad5387b3a597931c4e"
+  },
+  {
+    "name": "libbz2",
+    "version": "1.0.8-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libbz2-1.0.8-r6.apk",
+    "size_bytes": 35391,
+    "sha256": "1d588037cc45108acafdbb1507e9f683019a8816fb74d9aba9b0a2dc099463c4"
+  },
+  {
+    "name": "libcrypto3",
+    "version": "3.5.10-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libcrypto3-3.5.10-r0.apk",
+    "size_bytes": 2294835,
+    "sha256": "a22ab2d4e0413ea6ac2d2050b84c7ac609b581d1ecdb3abbc86a350c5fc37c64"
+  },
+  {
+    "name": "libcurl",
+    "version": "8.14.1-r4",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libcurl-8.14.1-r4.apk",
+    "size_bytes": 329994,
+    "sha256": "99768d3f61dc96ac3b35049a0df4107d9cc6c51e118e865628fa8fa781e0b419"
+  },
+  {
+    "name": "libdw",
+    "version": "0.193-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libdw-0.193-r0.apk",
+    "size_bytes": 233561,
+    "sha256": "9a5a7809a65f262efcab0fc40cf7c4f39654313ba586b75e511ef87bdbaf4a51"
+  },
+  {
+    "name": "libedit",
+    "version": "20250104.3.1-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libedit-20250104.3.1-r1.apk",
+    "size_bytes": 78280,
+    "sha256": "2efe96a11315c8d3693da1c2546a7441935a94749326c148ad0325ad5f9cb039"
+  },
+  {
+    "name": "libedit-dev",
+    "version": "20250104.3.1-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libedit-dev-20250104.3.1-r1.apk",
+    "size_bytes": 7705,
+    "sha256": "786e3fedebe2129e9a9f45caee4827f00cc0c94a1a4f46832b5509229f41ac1d"
+  },
+  {
+    "name": "libelf",
+    "version": "0.193-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libelf-0.193-r0.apk",
+    "size_bytes": 44640,
+    "sha256": "cbc2cbd52e27a381f17892392417fecfbeaba354479d3acd923cf57967d1b25a"
+  },
+  {
+    "name": "libexpat",
+    "version": "2.11.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libexpat-2.11.0-r0.apk",
+    "size_bytes": 66060,
+    "sha256": "fd28ec2d3e5d8c6e424d957f4cdbf69c02725c3ac56b19bf7267c02facaaa7ec"
+  },
+  {
+    "name": "libformw",
+    "version": "6.5_p20250503-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libformw-6.5_p20250503-r0.apk",
+    "size_bytes": 28583,
+    "sha256": "7e18699baef2225e68c6e0876ba2062e2afa4f641c4a72ce7b6ea56507a20835"
+  },
+  {
+    "name": "libgcc",
+    "version": "14.2.0-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libgcc-14.2.0-r6.apk",
+    "size_bytes": 67013,
+    "sha256": "ba1835eec3ad8a120efd3d5020e561d53553a0513763a08f509e3ce6d4baa9ca"
+  },
+  {
+    "name": "libgomp",
+    "version": "14.2.0-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libgomp-14.2.0-r6.apk",
+    "size_bytes": 145042,
+    "sha256": "97a2f9a89d8b3cc7714e1d5a0ab2e01bce711e8a3b330db36b5f876d9aa4ec8c"
+  },
+  {
+    "name": "libidn2",
+    "version": "2.3.7-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libidn2-2.3.7-r0.apk",
+    "size_bytes": 105191,
+    "sha256": "9ddc248988707da96752077d05bacbda751d46cc1f7aa1460b3a40c4fbf66a6e"
+  },
+  {
+    "name": "libmagic",
+    "version": "5.46-r2",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libmagic-5.46-r2.apk",
+    "size_bytes": 513856,
+    "sha256": "3eb9708cf0ae3ea3ef17ad546fe5b18636cd8d5568922c5b79c822e2e2eeb88b"
+  },
+  {
+    "name": "libmenuw",
+    "version": "6.5_p20250503-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libmenuw-6.5_p20250503-r0.apk",
+    "size_bytes": 14419,
+    "sha256": "98645c65186b3650ae96c901226b627d84314540e9a7a1ac5c8279a20ace224a"
+  },
+  {
+    "name": "libncurses++",
+    "version": "6.5_p20250503-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libncurses++-6.5_p20250503-r0.apk",
+    "size_bytes": 25529,
+    "sha256": "47c7bccda80442178014da9ea73e75a378d3f5183e2e5366d1ad43174c893442"
+  },
+  {
+    "name": "libncursesw",
+    "version": "6.5_p20250503-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libncursesw-6.5_p20250503-r0.apk",
+    "size_bytes": 161279,
+    "sha256": "419b375e8a4345e7172b1f0f3a3c57db61374f5408cdb875d9e860bd4c243aca"
+  },
+  {
+    "name": "libpanelw",
+    "version": "6.5_p20250503-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libpanelw-6.5_p20250503-r0.apk",
+    "size_bytes": 5966,
+    "sha256": "e09049ba44385a53ad9c39386a1868ef677c025859ea38fe286072263799537c"
+  },
+  {
+    "name": "libpcre2-16",
+    "version": "10.46-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libpcre2-16-10.46-r1.apk",
+    "size_bytes": 271241,
+    "sha256": "0d35b3f6bdcab6d261164204a4137f5870898a92a9c81d4ec5ef249f37c6c709"
+  },
+  {
+    "name": "libpcre2-32",
+    "version": "10.46-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libpcre2-32-10.46-r1.apk",
+    "size_bytes": 252494,
+    "sha256": "c80241f2bed22f53edec2bcbc525ab1f8d34f98ed0cfc4cfedad2a51dd0aaba9"
+  },
+  {
+    "name": "libpsl",
+    "version": "0.21.5-r3",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libpsl-0.21.5-r3.apk",
+    "size_bytes": 55377,
+    "sha256": "b9f7270cb2980876f57360f38ca11093aefaf7f5eb4b777dfbc4e5738449e438"
+  },
+  {
+    "name": "libssl3",
+    "version": "3.5.10-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libssl3-3.5.10-r0.apk",
+    "size_bytes": 375256,
+    "sha256": "2a45d4a4023329815c6fc1c4a18ad59584f00b9cd82a8d64b90519b1034ab399"
+  },
+  {
+    "name": "libstdc++",
+    "version": "14.2.0-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libstdc++-14.2.0-r6.apk",
+    "size_bytes": 906209,
+    "sha256": "0d2f054057a4f932e985a129eccb79908b40964185139a0a609aed3032aba064"
+  },
+  {
+    "name": "libstdc++-dev",
+    "version": "14.2.0-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libstdc++-dev-14.2.0-r6.apk",
+    "size_bytes": 4006405,
+    "sha256": "a606b1b4a2cebce71443c3c27876cec4b6d51a5216e362d8674760d6b1586b69"
+  },
+  {
+    "name": "libunistring",
+    "version": "1.3-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libunistring-1.3-r0.apk",
+    "size_bytes": 739708,
+    "sha256": "6b6631284b25fa28bb9e63f9d423145e96d0f7aeb55a592f5cd5d54fb39380f7"
+  },
+  {
+    "name": "libuv",
+    "version": "1.51.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/libuv-1.51.0-r0.apk",
+    "size_bytes": 96728,
+    "sha256": "730714e5032c7a16c34ac97c778bdd8a770f7927f3b1689616e331599226952c"
+  },
+  {
+    "name": "linux-headers",
+    "version": "6.14.2-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/linux-headers-6.14.2-r0.apk",
+    "size_bytes": 1647708,
+    "sha256": "08bc7264055d4ceca249e21f47875ccd7ae2dc7eaf49e235a83b1059e06d9089"
+  },
+  {
+    "name": "lz4-dev",
+    "version": "1.10.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/lz4-dev-1.10.0-r0.apk",
+    "size_bytes": 32856,
+    "sha256": "1132b5e0d72ced7acd2edb6fad2a1300456bb3543b682f1848de840cf4090156"
+  },
+  {
+    "name": "lz4-libs",
+    "version": "1.10.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/lz4-libs-1.10.0-r0.apk",
+    "size_bytes": 72093,
+    "sha256": "0470509674470528eeba694d256066006d628dcab7b77de1be9ba8a186493bab"
+  },
+  {
+    "name": "lz4-static",
+    "version": "1.10.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/lz4-static-1.10.0-r0.apk",
+    "size_bytes": 695668,
+    "sha256": "0501ca13b6a2fb8dcbccd896491c035ef4cc7dbdd525aaed4a9f42c72dc76978"
+  },
+  {
+    "name": "make",
+    "version": "4.4.1-r3",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/make-4.4.1-r3.apk",
+    "size_bytes": 118387,
+    "sha256": "5f9be4c947b967b060ea665907b7d0bf159baf78d6972c9e3e617f2061bbe4a7"
+  },
+  {
+    "name": "mpc1",
+    "version": "1.3.1-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/mpc1-1.3.1-r1.apk",
+    "size_bytes": 53978,
+    "sha256": "20dca4b0a808aef7d5d9e59eaa1dea59b929f65b103107a1396acab81c2ad278"
+  },
+  {
+    "name": "mpfr4",
+    "version": "4.2.1_p1-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/mpfr4-4.2.1_p1-r0.apk",
+    "size_bytes": 297631,
+    "sha256": "258d57fa9c59eee21110a2d3f44a96f893a132e77febb7a5c0abca8512c6fc30"
+  },
+  {
+    "name": "musl",
+    "version": "1.2.5-r13",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/musl-1.2.5-r13.apk",
+    "size_bytes": 418149,
+    "sha256": "d616c430bcbe0bf452b7f6ea2669f2cad14e85644a7599f4f495115d021742ef"
+  },
+  {
+    "name": "musl-dev",
+    "version": "1.2.5-r13",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/musl-dev-1.2.5-r13.apk",
+    "size_bytes": 2557519,
+    "sha256": "9d100736f645f15c01da723c9bafd8a843ae847ef4334aa4c0f53405dcfa4dff"
+  },
+  {
+    "name": "musl-fts",
+    "version": "1.2.7-r6",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/musl-fts-1.2.7-r6.apk",
+    "size_bytes": 7645,
+    "sha256": "7b97efd27c2626c05304a8520732966c9b6e0fc746bd39a14918c55da6495676"
+  },
+  {
+    "name": "ncurses-dev",
+    "version": "6.5_p20250503-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/ncurses-dev-6.5_p20250503-r0.apk",
+    "size_bytes": 71366,
+    "sha256": "dd3bd19c65f7db7f50d7be4231e28d47d3424f803207848bf2459dab4ebeab40"
+  },
+  {
+    "name": "ncurses-terminfo-base",
+    "version": "6.5_p20250503-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/ncurses-terminfo-base-6.5_p20250503-r0.apk",
+    "size_bytes": 21749,
+    "sha256": "3d37403e0b5ab9eb0c1ce269444e4a385faec9fe6af452c1c6956806b13d2bd6"
+  },
+  {
+    "name": "nghttp2-libs",
+    "version": "1.69.0-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/nghttp2-libs-1.69.0-r0.apk",
+    "size_bytes": 63594,
+    "sha256": "19db967a36f1e041e96240484d94063354f5c837e36d50daa017c2e96393a5e7"
+  },
+  {
+    "name": "patch",
+    "version": "2.8-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/patch-2.8-r0.apk",
+    "size_bytes": 71168,
+    "sha256": "f27c2d1c55950c62f065f3f33c0c6501676ff02f327ab37a345e7fb1ab7c0a8b"
+  },
+  {
+    "name": "pcre2",
+    "version": "10.46-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/pcre2-10.46-r1.apk",
+    "size_bytes": 295618,
+    "sha256": "7c24699bbfc009e02c23577071a09c80f687c051138f3863eb732eeb45da1f36"
+  },
+  {
+    "name": "pcre2-dev",
+    "version": "10.46-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/pcre2-dev-10.46-r1.apk",
+    "size_bytes": 16960,
+    "sha256": "be99ea201222c57fa74f290195624bac5253bca53060c047379542c8a757c531"
+  },
+  {
+    "name": "perl",
+    "version": "5.40.4-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/perl-5.40.4-r0.apk",
+    "size_bytes": 9653403,
+    "sha256": "a99a05088b8ab15ef95048cf894cd209983bc2b7564ea6e3f0b69e8666c6124b"
+  },
+  {
+    "name": "pkgconf",
+    "version": "2.4.3-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/pkgconf-2.4.3-r0.apk",
+    "size_bytes": 54470,
+    "sha256": "aac7d6e71d71294cbfefdaaa29ce56eccb758a2d7131861aa6d1bc32ba8e7c57"
+  },
+  {
+    "name": "rhash-libs",
+    "version": "1.4.5-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/rhash-libs-1.4.5-r0.apk",
+    "size_bytes": 135980,
+    "sha256": "85897a8f9d2e519fd7316df2d7e97a6fc1e93741f5d9921ff386a03ef07ae38d"
+  },
+  {
+    "name": "samurai",
+    "version": "1.2-r7",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/samurai-1.2-r7.apk",
+    "size_bytes": 29508,
+    "sha256": "1d54928a0266e0b9173073e254c769a23a0c437a1397881738e6507898bc3fe6"
+  },
+  {
+    "name": "strace",
+    "version": "6.13-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/strace-6.13-r0.apk",
+    "size_bytes": 443185,
+    "sha256": "5e17811d3f9ab48cd1ff98450b0bf9541a259b6e1e60520b1a1b1ad737dbb559"
+  },
+  {
+    "name": "xz-libs",
+    "version": "5.8.5-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/xz-libs-5.8.5-r0.apk",
+    "size_bytes": 118703,
+    "sha256": "7ada1c654d85dda5a9569defad0d243cf560a127e0211fd6e50a3c95f40e76d6"
+  },
+  {
+    "name": "zlib",
+    "version": "1.4-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zlib-1.4-r0.apk",
+    "size_bytes": 55065,
+    "sha256": "279972bab4f817182d9617984880bc29471f1d3016f92265be10d71e6f95ca74"
+  },
+  {
+    "name": "zlib-dev",
+    "version": "1.4-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zlib-dev-1.4-r0.apk",
+    "size_bytes": 34769,
+    "sha256": "45fe9891c03d02d8ba155d15ff6da9d92aa2bcef045fbd085ed913c334145086"
+  },
+  {
+    "name": "zlib-static",
+    "version": "1.4-r0",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zlib-static-1.4-r0.apk",
+    "size_bytes": 59449,
+    "sha256": "7b229b84708116c36942e9df6674d3cf5bef4380f678022e62d58ca8813dd362"
+  },
+  {
+    "name": "zstd",
+    "version": "1.6.0-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zstd-1.6.0-r1.apk",
+    "size_bytes": 127590,
+    "sha256": "8240fab3a4187ba670637e1ce4500fef75732104fe55e8f8746f9d7e3273f481"
+  },
+  {
+    "name": "zstd-dev",
+    "version": "1.6.0-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zstd-dev-1.6.0-r1.apk",
+    "size_bytes": 56943,
+    "sha256": "258e7c357efdf6db436bf75989df4466160cb385489cdc26e28bc2d9aa177964"
+  },
+  {
+    "name": "zstd-libs",
+    "version": "1.6.0-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zstd-libs-1.6.0-r1.apk",
+    "size_bytes": 334819,
+    "sha256": "0d614fab1cf67b1a1258c979a6d3e9875084731ada7bfd499090f083ca506bed"
+  },
+  {
+    "name": "zstd-static",
+    "version": "1.6.0-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/aarch64/zstd-static-1.6.0-r1.apk",
+    "size_bytes": 3146472,
+    "sha256": "9d4bb0eadc203fad403f2f0c7f017328aca9c22bfabed78fb49f0274993ca8b8"
+  }
+]
