@@ -73,7 +73,7 @@
 ### 当前状态
 
 - **已在实车验证**：AGL root、持久化 SSH、重启后自动恢复、自愈、Android adb 通道；
-- **验证机型**：ID.3（2021–2023）、ID.4 X（2021–2023）；
+- **验证机型**：ID.3（2021–2023）、ID.4 X（2021–2023）、ID.4 CROZZ（2021–2023）；
 - **平台**：MEB Gen1 / ICAS3 / Exynos Auto V9（QNX + AGL + Android 三 guest）；
 - 其他车型与代际见下一个表。
 
@@ -83,7 +83,7 @@
 |---|---|---|---|
 | **ID.3** | **2021 / 2022 / 2023** | ICAS3（MEB Gen1） | ✅ **已实测** |
 | **ID.4 X** | **2021 / 2022 / 2023** | ICAS3（MEB Gen1） | ✅ **已实测** |
-| ID.4 CROZZ | 2021 / 2022 / 2023 | ICAS3（同代） | ⚠️ **未验证** |
+| ID.4 CROZZ | 2021 / 2022 / 2023 | ICAS3（同代） | ✅ **已实测** |
 | ID.3 / ID.4 X **Gen2** | 2024 起 | ICAS3 + ID.S 5.0（**MEB Gen2**） | ❌ 不适用 |
 
 **代际划分**：
@@ -530,7 +530,7 @@ MIT，仅覆盖本仓库中自编的代码与文档，不覆盖厂商材料。
 
 - **Verified on real vehicles**: AGL root, persistent SSH, recovery after reboot,
   self-healing, and the Android adb channel;
-- **Verified models**: ID.3 (2021–2023) and ID.4 X (2021–2023);
+- **Verified models**: ID.3 (2021–2023), ID.4 X (2021–2023), and ID.4 CROZZ (2021–2023);
 - **Platform**: MEB Gen1 / ICAS3 / Exynos Auto V9 (QNX + AGL + Android);
 - Other models and generations are listed in the table below.
 
@@ -540,7 +540,7 @@ MIT，仅覆盖本仓库中自编的代码与文档，不覆盖厂商材料。
 |---|---|---|---|
 | **ID.3** | **2021 / 2022 / 2023** | ICAS3 (MEB Gen1) | ✅ **verified** |
 | **ID.4 X** | **2021 / 2022 / 2023** | ICAS3 (MEB Gen1) | ✅ **verified** |
-| ID.4 CROZZ | 2021 / 2022 / 2023 | ICAS3 (same generation) | ⚠️ **not verified** |
+| ID.4 CROZZ | 2021 / 2022 / 2023 | ICAS3 (same generation) | ✅ **verified** |
 | ID.3 / ID.4 X **Gen2** | 2024 onwards | ICAS3 + ID.S 5.0 (**MEB Gen2**) | ❌ not applicable |
 
 Generation split:
@@ -839,3 +839,13 @@ compliance — verify and comply with local law.
 ---
 
 *Last updated: 2026-11-15 — verified on a real vehicle (MEB Gen1 / ICAS3 SW 2995).*
+
+---
+
+## 赞赏
+
+折腾车机挺有意思，也得花时间、费心思，再搭上一些流量和不少 AI Token。
+
+如果这个项目帮到了你，欢迎支持我继续折腾。谢谢 :)
+
+![赞赏码](assets/sponsor-qr.jpg)
